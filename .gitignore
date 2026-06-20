@@ -1,0 +1,33 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.sixth/
+*.code-workspace
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+config/database.local.php
+
+# Logs, caches, and temporary files
+*.log
+*.cache
+*.tmp
+*.temp
+tmp/
+temp/
+cache/
+
+# Test and tooling output
+.phpunit.result.cache
+coverage/
+
+# Local database exports and backups
+*.bak
+*.sql.gz
+*.sql.zip
+database/backups/
